@@ -53,7 +53,7 @@
     "magic-string": "1.5.1"
   },
   "devDependencies": {
-    "@html-validate/commitlint-config": "4.4.3",
+    "@html-validate/commitlint-config": "4.4.4",
     "@html-validate/eslint-config": "9.25.9",
     "@html-validate/eslint-config-typescript": "9.25.4",
     "@html-validate/eslint-config-typescript-typeinfo": "9.25.4",
