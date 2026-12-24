@@ -1,5 +1,11 @@
 # @sidvind/rollup-plugin-worker changelog
 
+## 2.2.2 (2026-12-24)
+
+### Bug Fixes
+
+- **deps:** update dependency magic-string to v1.5.3 ([ede2b6a](https://github.com/ext/rollup-plugin-worker/commit/ede2b6a66257994d15717ed5ccd6c90076e2c105))
+
 ## 2.2.1 (2026-12-23)
 
 ### Bug Fixes
